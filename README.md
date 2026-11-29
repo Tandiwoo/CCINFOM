@@ -7,7 +7,4 @@ CCINFOM S40E Group 5 - PHP + MySQL + Bootstrap
 3. Open http://localhost/phpmyadmin -> Import -> db/schema.sql, then db/sample_data.sql
 4. Open http://localhost/sari-sari-store/
 
-## Pattern (copy suppliers/ for your module)
-- list.php   = table + filters + Edit/Delete buttons
-- form.php   = Add and Edit (same file)
-- delete.php = delete
+
