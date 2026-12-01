@@ -5,6 +5,6 @@ CCINFOM S40E Group 5 - PHP + MySQL + Bootstrap
 1. Install XAMPP. Start Apache and MySQL.
 2. Put this folder in C:\xampp\htdocs\  (folder name: sari-sari-store)
 3. Open http://localhost/phpmyadmin -> Import -> db/schema.sql, then db/sample_data.sql
-4. Open http://localhost/sari-sari-store/
+4. Open http://localhost/CCINFOM-main/
 
 
