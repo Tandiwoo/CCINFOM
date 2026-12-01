@@ -1,4 +1,4 @@
-<?php /* Usage: set $title, then require this file. */ ?>
+<?php  ?>
 <!DOCTYPE html>
 <html lang="en">
 <head>

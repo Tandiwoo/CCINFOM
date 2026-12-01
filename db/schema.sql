@@ -1,6 +1,3 @@
--- Sari-Sari Store Inventory and Sales Management System
--- Run this first, then sample_data.sql.
-
 DROP DATABASE IF EXISTS sari_sari_store;
 CREATE DATABASE sari_sari_store;
 USE sari_sari_store;

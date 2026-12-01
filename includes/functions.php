@@ -1,7 +1,5 @@
 <?php
-// Shared helpers for sales + salesdetails. Use: require '../includes/functions.php';
 
-// Recalculate totalAmount (sum of subtotals) and changeAmount of one transaction.
 function recalcTransaction(PDO $pdo, $transactionID) {
     $pdo->prepare('UPDATE salestransaction t
                    SET t.totalAmount = (SELECT COALESCE(SUM(d.subtotal), 0)
@@ -15,7 +13,7 @@ function recalcTransaction(PDO $pdo, $transactionID) {
 // Move stock for ALL items of a transaction.
 // $direction = +1 -> return stock (cancel/delete a completed sale)
 // $direction = -1 -> take stock again (re-complete a cancelled sale)
-// Throws an Exception if stock is not enough. Call inside a DB transaction.
+
 function adjustStockForTransaction(PDO $pdo, $transactionID, $direction) {
     $items = $pdo->prepare('SELECT productID, quantitySold FROM salesdetails WHERE transactionID = ?');
     $items->execute([$transactionID]);

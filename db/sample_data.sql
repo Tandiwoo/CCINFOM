@@ -1,4 +1,3 @@
--- Sample data: at least 10 records per table. Run after schema.sql.
 USE sari_sari_store;
 
 INSERT INTO supplier (supplierID, supplierName, contactPerson, contactNumber, email, address, city, supplierType, paymentTerms, status, dateRegistered) VALUES
@@ -97,10 +96,4 @@ INSERT INTO salesdetails (salesDetailID, transactionID, productID, lineNumber, q
   (33, 14, 12, 2, 2, '35.00', '28.00', '0.00', '70.00', NULL),
   (34, 14, 2, 3, 1, '28.00', '23.00', '0.00', '28.00', NULL);
 
--- Check: stockQuantity should equal initialStock + restocked - sold (completed sales only). Every row should show OK.
--- SELECT p.productID, p.stockQuantity,
---   p.initialStock
---   + COALESCE((SELECT SUM(quantityReceived) FROM restock r WHERE r.productID = p.productID), 0)
---   - COALESCE((SELECT SUM(d.quantitySold) FROM salesdetails d JOIN salestransaction t ON t.transactionID = d.transactionID
---               WHERE d.productID = p.productID AND t.transactionStatus = 'Completed'), 0) AS computedStock
--- FROM product p;
+
