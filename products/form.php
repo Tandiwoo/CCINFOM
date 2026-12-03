@@ -1,12 +1,5 @@
 <?php
-<<<<<<< HEAD
-<<<<<<< HEAD
-=======
 // One file for both ADD and EDIT. If ?id=.. is present -> edit mode.
->>>>>>> 7d8de0e637ebe793bc11b2d318b5cc0e5441d5bf
-=======
-// One file for both ADD and EDIT. If ?id=.. is present -> edit mode.
->>>>>>> 7d8de0e637ebe793bc11b2d318b5cc0e5441d5bf
 require '../config/db.php';
 $id = $_GET['id'] ?? null;
 $error = null;
@@ -26,15 +19,7 @@ if ($id) {
 }
 
 if ($_SERVER['REQUEST_METHOD'] === 'POST') {
-<<<<<<< HEAD
-<<<<<<< HEAD
-    $p = array_merge($p, array_intersect_key($_POST, $p));
-=======
-    $p = array_merge($p, array_intersect_key($_POST, $p)); // keep entered values if validation fails
->>>>>>> 7d8de0e637ebe793bc11b2d318b5cc0e5441d5bf
-=======
-    $p = array_merge($p, array_intersect_key($_POST, $p)); // keep entered values if validation fails
->>>>>>> 7d8de0e637ebe793bc11b2d318b5cc0e5441d5bf
+    $p = array_merge($p, array_intersect_key($_POST, $p)); 
     $price = $_POST['unitPrice']; $cost = $_POST['unitCost'];
     $init  = $_POST['initialStock']; $reorder = $_POST['reorderLevel'];
 
